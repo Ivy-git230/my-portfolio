@@ -6,7 +6,7 @@ Welcome to my full-stack developer portfolio. This site showcases my personal pr
 
 ## 🌐 Live Links
 
-- **Frontend**: [https://portfolio-frontend-kza5.onrender.com](https://portfolio-frontend-kza5.onrender.com)
+- **Frontend**: [https://my-portfolio-frontend-1ccb.onrender.com](https://my-portfolio-frontend-1ccb.onrender.com)
 - **Backend API**: [https://portfolio-3oyr.onrender.com/](https://portfolio-3oyr.onrender.com/)
 
 ---
