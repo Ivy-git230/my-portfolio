@@ -1,4 +1,4 @@
-# 🌟 Zipporah Kwamboka Portfolio
+# 🌟 Ivy Lacy Portfolio
 
 Welcome to my full-stack developer portfolio. This site showcases my personal projects, skills, and includes an admin dashboard to privately manage job applications or inquiries.
 
@@ -49,7 +49,7 @@ Welcome to my full-stack developer portfolio. This site showcases my personal pr
 
 1. **Clone the repository**
 
-git clone https://github.com/Zippykitche/portfolio.git
+git clone https://github.com/Ivy-git230/my-portfolio.git
 cd portfolio
 
 - Backend setup
@@ -78,8 +78,8 @@ Nutrifit Supplements Store – E-commerce app for supplements
 Each project card links to a live version.
 
 📬 Contact Me
-📧 Email: zippyk80@gmail.com
+📧 Email: ivy23029@gmail.com
 
-💼 LinkedIn: www.linkedin.com/in/zipporah-kwamboka
+💼 LinkedIn: www.linkedin.com/in/ivy-lacy
 
-Built with 💻, designed with care — Zipporah Kwamboka
+Built with 💻, designed with care — Ivy Lacy

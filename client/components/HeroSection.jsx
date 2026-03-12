@@ -6,14 +6,14 @@ export default function HeroSection() {
       <div className="hero-content relative z-10">
         <div className="hero-text">
           <h2 className="hero-greeting">Hi, My name is</h2>
-          <h1 className="hero-name"> Zipporah Kwamboka</h1>
+          <h1 className="hero-name"> Ivy Lacy</h1>
           <h3 className="hero-title">
             I am a <span className="highlight">Software Engineer</span>
           </h3>
           <p className="hero-subtitle">I make the complex simple.</p>
           <div className="hero-action">
           <a
-  href="/files/ZipporahCV.pdf"
+  href="/files/LacyCV.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="hero-button flex items-center gap-2"
@@ -40,7 +40,7 @@ export default function HeroSection() {
             {/* Main image */}
             <img
               src="/images/profile4.jpg"
-              alt="Zipporah Kwamboka"
+              alt="Ivy Lacy"
               className="hero-image relative z-10 rounded-xl max-w-[300px]"
             />
           </div>

@@ -31,7 +31,7 @@ export default function About() {
             {/* Main image */}
             <img
               src="/images/profile3.jpg"
-              alt="Zipporah Kwamboka"
+              alt="Ivy Lacy"
               className="about-image relative z-10 rounded-xl max-w-[300px]"
             />
           </div>
@@ -39,11 +39,11 @@ export default function About() {
         <div className="about-text-content">
         <h2 className="about-heading text-8xl font-bold text-[rgb(246,119,138)] opacity-11 mb-2 ">About Me</h2>
          <h3 className="text-2xl font-semibold mb-2">
-            My name is <span className="highlight">Zipporah</span>
+            My name is <span className="highlight">Ivy</span>
           </h3>
         <p className="text-gray-400 text-xl mb-4 font-semibold">Software Engineer</p>
         <p className="about-text">
-          I'm <span className="highlight">Zipporah Kwamboka</span>, a passionate and detail-oriented software developer based in Nairobi, Kenya.
+          I'm <span className="highlight">Ivy Lacy</span>, a passionate and detail-oriented software developer based in United States.
            I specialize in building intuitive and elegant web applications with a strong focus on user experience and clean, scalable code.
         </p>
         <p className="about-text">

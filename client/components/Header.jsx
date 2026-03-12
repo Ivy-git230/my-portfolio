@@ -17,7 +17,7 @@ export default function Header() {
   return (
     <header className="header">
       <div className="header-container">
-        <div className={`logo ${pacifico.className}`}>Zipporah</div>
+        <div className={`logo ${pacifico.className}`}>Ivy</div>
         <div className="hamburger" onClick={toggleMenu}>
           ☰
         </div>
@@ -30,11 +30,11 @@ export default function Header() {
           <a href="#contact">Contact Me</a>
         </nav>
         <a
-  href="mailto:zippyk80@gmail.com"
+  href="mailto:ivy23029@gmail.com"
   onClick={(e) => {
     setTimeout(() => {
       const newTab = window.open(
-        "https://mail.google.com/mail/?view=cm&fs=1&to=zippyk80@gmail.com",
+        "https://mail.google.com/mail/?view=cm&fs=1&to=ivy23029@gmail.com",
         "_blank"
       );
       if (newTab) {

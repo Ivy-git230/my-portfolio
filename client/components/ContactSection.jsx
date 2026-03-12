@@ -19,10 +19,10 @@ export default function ContactSection() {
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-8xl font-bold text-[rgb(246,119,138)] opacity-14 mb-2">Get in Touch</h2>
         <p className="text-2xl font-bold mb-12">Need to talk about project?</p>
-        <a href="mailto:zippyk80@gmail.com?subject=Hello%20Zipporah&body=Hi%20Zipporah%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20wanted%20to%20reach%20out!"
+        <a href="mailto:ivy23029@gmail.com?subject=Hello%20Ivy&body=Hi%20Ivy%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20wanted%20to%20reach%20out!"
     onClick={(e) => {setTimeout(() => {
       const newTab = window.open(
-        "https://mail.google.com/mail/?view=cm&fs=1&to=zippyk80@gmail.com&su=Hello%20Zipporah&body=Hi%20Zipporah%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20wanted%20to%20reach%20out!",
+        "https://mail.google.com/mail/?view=cm&fs=1&to=ivy23029@gmail.com&su=Hello%20Ivy&body=Hi%20Ivy%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20wanted%20to%20reach%20out!",
         "_blank"
       );
       if (newTab) {
@@ -36,13 +36,8 @@ export default function ContactSection() {
         </a>
         <p className="mt-10 mb-4 text-lg">You can find me on</p>
         <div className="flex justify-center gap-4 flex-wrap">
-          <IconLink href="https://www.facebook.com/Zipporah.KwambokaX/"><FaFacebookF /></IconLink>
-          <IconLink href="https://m.me/Zipporah.KwambokaX"><FaFacebookMessenger /></IconLink>
-          <IconLink href="https://x.com/zippy_kwamboka"><SiX /></IconLink>
-          <IconLink href="https://www.instagram.com/zipporah_kwa.mboka/"><FaInstagram /></IconLink>
-          <IconLink href="https://www.linkedin.com/in/zipporah-kwamboka/"><FaLinkedinIn /></IconLink>
-          <IconLink href="https://wa.me/+254757142737"><FaWhatsapp /></IconLink>
-          <IconLink href="https://github.com/Zippykitche"><FaGithub /></IconLink>
+          <IconLink href="https://www.linkedin.com/in/ivy-lacy-a1b4343b6/"><FaLinkedinIn /></IconLink>
+          <IconLink href="https://github.com/Ivy-git230"><FaGithub /></IconLink>
         </div>
       </div>
        {/* Show Login Button + Form */}
@@ -50,7 +45,7 @@ export default function ContactSection() {
         {!showLogin && (
           <button
             onClick={() => setShowLogin(true)}
-            className={`logo ${pacifico.className}`}>Zipporah
+            className={`logo ${pacifico.className}`}>Ivy
           </button>
         )}
       </div>
